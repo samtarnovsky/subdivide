@@ -1,0 +1,111 @@
+﻿{
+  "municipality": "Wake County NC",
+  "slug": "wake-county-nc",
+  "last_updated": "2026-06-06T13:31:02.294Z",
+  "source_documents": [
+    "seed_config"
+  ],
+  "rules": {
+    "rca_pct": 22,
+    "rca_label": "Tree Conservation Area",
+    "cul_de_sac_max_length_ft": 500,
+    "block_length_min_ft": 200,
+    "block_length_max_ft": 1200,
+    "road_row": {
+      "local_ft": 50,
+      "minor_collector_ft": 60,
+      "major_collector_ft": 60
+    },
+    "min_access_points": {
+      "comment": "Based on site access standards",
+      "thresholds": [
+        {
+          "units_above": 0,
+          "min_access_points": 1
+        },
+        {
+          "units_above": 100,
+          "min_access_points": 2
+        }
+      ]
+    },
+    "play_lawn_min_acres": 0.25,
+    "play_lawn_pct_of_ros": null,
+    "amenity_required_above_units": 50,
+    "amenity_min_acres": 2,
+    "entrance_median_required": null,
+    "lot_widths": {
+      "TH24_ft": 24,
+      "SF40_ft": 40,
+      "SF50_ft": 50,
+      "SF60_ft": 60
+    },
+    "max_lot_coverage_pct": 65,
+    "tia_threshold_units": 100,
+    "perimeter_buffer_ft": 30,
+    "buffers_by_adjacency": {
+      "highway_arterial_ft": 100,
+      "railroad_ft": 50,
+      "commercial_ft": 15,
+      "industrial_ft": 25,
+      "residential_ft": 10
+    },
+    "open_space_pct": 3.5,
+    "supplemental_open_space_pct": 5,
+    "non_res_area_pct": 5,
+    "max_impervious_pct": 24,
+    "scm_required": true,
+    "tca_required_pct": 22
+  },
+  "proximity_rules": [
+    {
+      "trigger": "I-540",
+      "condition": "adjacent",
+      "buffer_ft": 100,
+      "buffer_type": "Type A",
+      "side": "all sides",
+      "notes": "NCDOT right-of-way buffer"
+    },
+    {
+      "trigger": "I-40",
+      "condition": "adjacent",
+      "buffer_ft": 100,
+      "buffer_type": "Type A",
+      "side": "all sides",
+      "notes": "NCDOT right-of-way buffer"
+    },
+    {
+      "trigger": "US-1",
+      "condition": "adjacent",
+      "buffer_ft": 75,
+      "buffer_type": "Type B",
+      "side": "all sides",
+      "notes": "NCDOT right-of-way buffer"
+    },
+    {
+      "trigger": "watershed_overlay",
+      "condition": "overlay",
+      "buffer_ft": 100,
+      "buffer_type": "riparian",
+      "side": null,
+      "notes": "Jordan Lake watershed rules apply in portions of SW Wake County"
+    },
+    {
+      "trigger": "perennial_stream",
+      "condition": "adjacent",
+      "buffer_ft": 100,
+      "buffer_type": "riparian",
+      "side": "both",
+      "notes": "50ft undisturbed + 50ft managed per Wake County"
+    },
+    {
+      "trigger": "intermittent_stream",
+      "condition": "adjacent",
+      "buffer_ft": 50,
+      "buffer_type": "riparian",
+      "side": "both",
+      "notes": "50ft buffer, may reduce to 30ft in some zones"
+    }
+  ],
+  "confidence": "high"
+}

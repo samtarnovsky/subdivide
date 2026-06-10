@@ -1,0 +1,27 @@
+{
+  "name": "subdivide",
+  "version": "1.0.0",
+  "description": "Residential subdivision yield sketcher for Lennar",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "concurrently \"node server/index.js\" \"cd client && npm start\"",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-http-proxy": "^2.0.0",
+    "multer": "^1.4.5-lts.1",
+    "node-fetch": "^2.7.0",
+    "pdfkit": "^0.14.0",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^9.0.0",
+    "concurrently": "^8.2.0"
+  },
+  "devDependencies": {}
+}

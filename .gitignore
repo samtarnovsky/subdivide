@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/build/
+.env
+*.log
+projects/*.json
+library/*.json
+library/*.pdf

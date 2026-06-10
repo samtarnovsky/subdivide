@@ -1,0 +1,85 @@
+﻿{
+  "municipality": "Durham NC",
+  "slug": "durham-nc",
+  "last_updated": "2026-06-06T13:31:02.296Z",
+  "source_documents": [
+    "seed_config"
+  ],
+  "rules": {
+    "rca_pct": null,
+    "rca_label": "Resource Conservation Area",
+    "cul_de_sac_max_length_ft": 600,
+    "block_length_min_ft": 200,
+    "block_length_max_ft": 1200,
+    "road_row": {
+      "local_ft": 50,
+      "minor_collector_ft": 60,
+      "major_collector_ft": 70
+    },
+    "min_access_points": {
+      "comment": "Durham LDC — verify latest version",
+      "thresholds": [
+        {
+          "units_above": 0,
+          "min_access_points": 1
+        },
+        {
+          "units_above": 75,
+          "min_access_points": 2
+        }
+      ]
+    },
+    "play_lawn_min_acres": 0.25,
+    "amenity_required_above_units": 75,
+    "amenity_min_acres": 1.5,
+    "entrance_median_required": null,
+    "lot_widths": {
+      "TH24_ft": 22,
+      "SF40_ft": 40,
+      "SF50_ft": 50,
+      "SF60_ft": 60
+    },
+    "max_lot_coverage_pct": 70,
+    "tia_threshold_units": 75,
+    "perimeter_buffer_ft": 25,
+    "buffers_by_adjacency": {
+      "highway_arterial_ft": 100,
+      "railroad_ft": 50,
+      "commercial_ft": 20,
+      "industrial_ft": 30,
+      "residential_ft": 10
+    },
+    "open_space_pct": 5,
+    "max_impervious_pct": 24,
+    "scm_required": true,
+    "tca_required_pct": null
+  },
+  "proximity_rules": [
+    {
+      "trigger": "I-85",
+      "condition": "adjacent",
+      "buffer_ft": 100,
+      "buffer_type": "Type A",
+      "side": "all sides",
+      "notes": "NCDOT ROW buffer"
+    },
+    {
+      "trigger": "I-40",
+      "condition": "adjacent",
+      "buffer_ft": 100,
+      "buffer_type": "Type A",
+      "side": "all sides",
+      "notes": "NCDOT ROW buffer"
+    },
+    {
+      "trigger": "perennial_stream",
+      "condition": "adjacent",
+      "buffer_ft": 100,
+      "buffer_type": "riparian",
+      "side": "both",
+      "notes": "Durham riparian buffer per LDC"
+    }
+  ],
+  "confidence": "medium",
+  "notes": "Durham new LDC published 2025 — verify all values against current document"
+}

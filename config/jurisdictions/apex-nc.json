@@ -1,0 +1,39 @@
+{
+  "municipality": "Apex NC",
+  "slug": "apex-nc",
+  "known": true,
+  "last_updated": "2026-06-06T13:49:46.573Z",
+  "source_documents": [
+    "seed_config"
+  ],
+  "rules": {
+    "rca_pct": 22,
+    "rca_label": "Tree Conservation Area",
+    "cul_de_sac_max_length_ft": 500,
+    "road_row": {
+      "local_ft": 50,
+      "minor_collector_ft": 60,
+      "major_collector_ft": 60
+    },
+    "max_lot_coverage_pct": 65,
+    "tia_threshold_units": 100,
+    "max_impervious_pct": 24,
+    "scm_required": true,
+    "buffers_by_adjacency": {
+      "highway_arterial_ft": 100,
+      "railroad_ft": 100,
+      "commercial_ft": 15,
+      "industrial_ft": 25
+    }
+  },
+  "proximity_rules": [
+    {
+      "trigger": "I-540",
+      "buffer_ft": 100,
+      "buffer_type": "Type A",
+      "side": "all sides",
+      "notes": "Confirmed in Apex DD reports"
+    }
+  ],
+  "confidence": "medium"
+}

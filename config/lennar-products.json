@@ -1,0 +1,580 @@
+{
+  "version": "2025-09-11",
+  "division": "Raleigh",
+  "townhomes": [
+    {
+      "key": "Designer",
+      "label": "Designer FL TH",
+      "garage": "front_load",
+      "rearLoad": false,
+      "stories": 2,
+      "color": "#c0392b",
+      "plans": [
+        {
+          "name": "Cameron",
+          "width": 22,
+          "maxDepth": 57.83,
+          "sqft": 1581,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Kendall",
+          "width": 22,
+          "maxDepth": 52,
+          "sqft": 1427,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "James",
+          "width": 22,
+          "maxDepth": 53.5,
+          "sqft": 1596,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Carson II",
+          "width": 22,
+          "maxDepth": 58.83,
+          "sqft": 1785,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Grant",
+          "width": 24,
+          "maxDepth": 54,
+          "sqft": 1910,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Grayson",
+          "width": 24,
+          "maxDepth": 64,
+          "sqft": 2011,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Avalon II",
+          "width": 24.67,
+          "maxDepth": 58,
+          "sqft": 1847,
+          "typicalRole": "end"
+        },
+        {
+          "name": "Avalon III",
+          "width": 24.67,
+          "maxDepth": 57.83,
+          "sqft": 1894,
+          "typicalRole": "end"
+        },
+        {
+          "name": "Duncan",
+          "width": 27.67,
+          "maxDepth": 57.83,
+          "sqft": 2293,
+          "typicalRole": "end"
+        },
+        {
+          "name": "Coleman",
+          "width": 25.67,
+          "maxDepth": 59.92,
+          "sqft": 1945,
+          "typicalRole": "end",
+          "series": "Ardmore"
+        }
+      ],
+      "defaultInterior": "Cameron",
+      "defaultEnd": "Coleman",
+      "defaultBuildingSize": 4,
+      "minBuildingSize": 3
+    },
+    {
+      "key": "Emory",
+      "label": "Emory FL TH",
+      "garage": "front_load",
+      "rearLoad": false,
+      "stories": 2,
+      "color": "#e74c3c",
+      "plans": [
+        {
+          "name": "Dawson",
+          "width": 27.67,
+          "maxDepth": 58,
+          "sqft": 2272,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Delaney",
+          "width": 29.83,
+          "maxDepth": 58,
+          "sqft": 2359,
+          "typicalRole": "end"
+        }
+      ],
+      "defaultInterior": "Dawson",
+      "defaultEnd": "Delaney",
+      "defaultBuildingSize": 4,
+      "minBuildingSize": 3
+    },
+    {
+      "key": "Fulton",
+      "label": "Fulton FL TH",
+      "garage": "front_load",
+      "rearLoad": false,
+      "stories": 3,
+      "color": "#a93226",
+      "plans": [
+        {
+          "name": "Bailey",
+          "width": 23.67,
+          "maxDepth": 47,
+          "sqft": 2295,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Caroline",
+          "width": 23.67,
+          "maxDepth": 47,
+          "sqft": 2405,
+          "typicalRole": "end"
+        }
+      ],
+      "defaultInterior": "Bailey",
+      "defaultEnd": "Caroline",
+      "defaultBuildingSize": 4,
+      "minBuildingSize": 3
+    },
+    {
+      "key": "Venture",
+      "label": "Venture RL TH",
+      "garage": "rear_load",
+      "rearLoad": true,
+      "stories": 2,
+      "color": "#922b21",
+      "plans": [
+        {
+          "name": "Sawyer",
+          "width": 21,
+          "maxDepth": 53,
+          "sqft": 1684,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Sutton",
+          "width": 22,
+          "maxDepth": 58,
+          "sqft": 1946,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Dylan",
+          "width": 28,
+          "maxDepth": 55,
+          "sqft": 2460,
+          "typicalRole": "end"
+        }
+      ],
+      "defaultInterior": "Sutton",
+      "defaultEnd": "Dylan",
+      "defaultBuildingSize": 4,
+      "minBuildingSize": 3,
+      "note": "Requires alley."
+    },
+    {
+      "key": "Frazier",
+      "label": "Frazier RL TH",
+      "garage": "rear_load",
+      "rearLoad": true,
+      "stories": 3,
+      "color": "#7b241c",
+      "plans": [
+        {
+          "name": "Bradley",
+          "width": 21.67,
+          "maxDepth": 49,
+          "sqft": 2189,
+          "typicalRole": "interior"
+        },
+        {
+          "name": "Colton",
+          "width": 21.67,
+          "maxDepth": 49,
+          "sqft": 2190,
+          "typicalRole": "end"
+        }
+      ],
+      "defaultInterior": "Bradley",
+      "defaultEnd": "Colton",
+      "defaultBuildingSize": 4,
+      "minBuildingSize": 3,
+      "note": "Requires alley."
+    }
+  ],
+  "singleFamily": [
+    {
+      "key": "Hanover",
+      "label": "Hanover SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 25.67,
+      "maxDepth": 62,
+      "sqftRange": [
+        1940,
+        2373
+      ],
+      "stories": 2,
+      "color": "#f39c12",
+      "plans": [
+        {
+          "name": "Chadwick",
+          "width": 25.67,
+          "maxDepth": 59.92
+        },
+        {
+          "name": "Oakley II",
+          "width": 25.67,
+          "maxDepth": 61.92
+        },
+        {
+          "name": "Davidson",
+          "width": 27.67,
+          "maxDepth": 60
+        },
+        {
+          "name": "Spencer",
+          "width": 27.67,
+          "maxDepth": 55.5
+        }
+      ]
+    },
+    {
+      "key": "Sterling",
+      "label": "Sterling / Atlas SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 30,
+      "maxDepth": 75,
+      "sqftRange": [
+        1968,
+        2894
+      ],
+      "stories": 2,
+      "color": "#f0b429",
+      "plans": [
+        {
+          "name": "Somerset III",
+          "width": 29.5,
+          "maxDepth": 70
+        },
+        {
+          "name": "Winstead III",
+          "width": 29.5,
+          "maxDepth": 71.5
+        },
+        {
+          "name": "Nelson",
+          "width": 29.5,
+          "maxDepth": 74
+        },
+        {
+          "name": "Broadmoor",
+          "width": 30,
+          "maxDepth": 52
+        },
+        {
+          "name": "Copperleaf",
+          "width": 30,
+          "maxDepth": 61
+        },
+        {
+          "name": "Butler",
+          "width": 30,
+          "maxDepth": 75
+        }
+      ]
+    },
+    {
+      "key": "Carolina",
+      "label": "Carolina / Crown SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 40,
+      "maxDepth": 62,
+      "sqftRange": [
+        1515,
+        2999
+      ],
+      "color": "#27ae60",
+      "plans": [
+        {
+          "name": "McHenry",
+          "width": 40,
+          "maxDepth": 62
+        },
+        {
+          "name": "Morgan",
+          "width": 39,
+          "maxDepth": 61.83
+        },
+        {
+          "name": "Browning",
+          "width": 40,
+          "maxDepth": 56
+        },
+        {
+          "name": "Hughes",
+          "width": 39.5,
+          "maxDepth": 53
+        },
+        {
+          "name": "Winston",
+          "width": 38,
+          "maxDepth": 52
+        },
+        {
+          "name": "Clark",
+          "width": 51,
+          "maxDepth": 74
+        },
+        {
+          "name": "Madison",
+          "width": 39,
+          "maxDepth": 59.33
+        },
+        {
+          "name": "Tessa",
+          "width": 39,
+          "maxDepth": 60.67
+        }
+      ]
+    },
+    {
+      "key": "Summit",
+      "label": "Summit SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 40,
+      "maxDepth": 72,
+      "sqftRange": [
+        1826,
+        3035
+      ],
+      "color": "#16a085",
+      "plans": [
+        {
+          "name": "Clayton III",
+          "width": 51,
+          "maxDepth": 72
+        },
+        {
+          "name": "Hampshire",
+          "width": 36.67,
+          "maxDepth": 56.17
+        },
+        {
+          "name": "Mayflower III",
+          "width": 39,
+          "maxDepth": 63.67
+        },
+        {
+          "name": "Landrum III",
+          "width": 50,
+          "maxDepth": 55
+        },
+        {
+          "name": "Tryon III",
+          "width": 39,
+          "maxDepth": 63
+        }
+      ]
+    },
+    {
+      "key": "Sonoma",
+      "label": "Sonoma SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 36,
+      "maxDepth": 68,
+      "sqftRange": [
+        1274,
+        2777
+      ],
+      "color": "#1abc9c",
+      "plans": [
+        {
+          "name": "Beckman",
+          "width": 34,
+          "maxDepth": 60
+        },
+        {
+          "name": "Dover",
+          "width": 38,
+          "maxDepth": 64
+        },
+        {
+          "name": "Alan",
+          "width": 36,
+          "maxDepth": 68
+        },
+        {
+          "name": "Richmond",
+          "width": 38,
+          "maxDepth": 48
+        },
+        {
+          "name": "Kingwood",
+          "width": 36,
+          "maxDepth": 58
+        }
+      ]
+    },
+    {
+      "key": "Classic",
+      "label": "Classic II SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 50,
+      "maxDepth": 66,
+      "sqftRange": [
+        2816,
+        3424
+      ],
+      "stories": 2,
+      "color": "#2980b9",
+      "plans": [
+        {
+          "name": "Edison II",
+          "width": 49.67,
+          "maxDepth": 65.33
+        },
+        {
+          "name": "Eastman III",
+          "width": 50.83,
+          "maxDepth": 64
+        },
+        {
+          "name": "Galvani II",
+          "width": 50.83,
+          "maxDepth": 66.17
+        },
+        {
+          "name": "Graham",
+          "width": 48,
+          "maxDepth": 65
+        },
+        {
+          "name": "Dalton",
+          "width": 48,
+          "maxDepth": 53
+        }
+      ]
+    },
+    {
+      "key": "Highland",
+      "label": "Highland SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 51,
+      "maxDepth": 77,
+      "sqftRange": [
+        2393,
+        3481
+      ],
+      "stories": 2,
+      "color": "#3498db",
+      "plans": [
+        {
+          "name": "Clifton",
+          "width": 51,
+          "maxDepth": 77.17
+        },
+        {
+          "name": "Tyler",
+          "width": 51,
+          "maxDepth": 60.67
+        },
+        {
+          "name": "Hastings III",
+          "width": 61.58,
+          "maxDepth": 64.25
+        },
+        {
+          "name": "Marlette III",
+          "width": 62.33,
+          "maxDepth": 64.25
+        }
+      ]
+    },
+    {
+      "key": "Estate",
+      "label": "Estate SF",
+      "garage": "front_load",
+      "rearLoad": false,
+      "width": 54,
+      "maxDepth": 75,
+      "sqftRange": [
+        3799,
+        4100
+      ],
+      "stories": 2,
+      "color": "#8e44ad",
+      "plans": [
+        {
+          "name": "Escher III",
+          "width": 53,
+          "maxDepth": 68.33
+        },
+        {
+          "name": "Barrington III",
+          "width": 54,
+          "maxDepth": 65.5
+        },
+        {
+          "name": "Jennings III",
+          "width": 54,
+          "maxDepth": 74.5
+        }
+      ]
+    },
+    {
+      "key": "Cottage",
+      "label": "Cottage RL SF",
+      "garage": "rear_load",
+      "rearLoad": true,
+      "width": 26,
+      "maxDepth": 85,
+      "sqftRange": [
+        1968,
+        2590
+      ],
+      "stories": 2,
+      "color": "#d68910",
+      "plans": [
+        {
+          "name": "Sinclair",
+          "width": 23.5,
+          "maxDepth": 57
+        },
+        {
+          "name": "Walker II",
+          "width": 26,
+          "maxDepth": 52.25
+        },
+        {
+          "name": "Scottsdale",
+          "width": 23.5,
+          "maxDepth": 75
+        },
+        {
+          "name": "Waterbury",
+          "width": 26,
+          "maxDepth": 71.92
+        },
+        {
+          "name": "Tinsley",
+          "width": 26,
+          "maxDepth": 84.67
+        }
+      ]
+    }
+  ]
+}

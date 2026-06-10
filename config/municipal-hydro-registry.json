@@ -1,0 +1,93 @@
+{
+  "_comment": "Municipal watershed / riparian buffer overlay registry.",
+  "_comment2": "Each entry maps a municipality name (lowercase) to one or more ArcGIS FeatureServer layers.",
+  "_comment2": "geomType: 'polygon' = pre-computed buffer polygons (use as exclusion zones directly)",
+  "_comment3": "         'line'    = stream centerlines (server buffers at bufFt per streamType field)",
+  "_comment4": "streamTypeField: field name that indicates perennial vs intermittent (if geomType=line)",
+  "_comment5": "bufFt: fixed buffer distance in feet (if polygon type, this is just metadata)",
+  "_comment6": "To add a new municipality: find their ArcGIS open data portal, open the watershed/",
+  "_comment7": "  riparian buffer layer in the map viewer, open DevTools Network tab, filter by",
+  "_comment7": "  'FeatureServer', pan the map, copy the base URL (stop at /query).",
+
+  "municipalities": {
+    "raleigh": {
+      "name": "City of Raleigh, NC",
+      "sources": [
+        {
+          "url": "https://maps.raleighnc.gov/arcgis/rest/services/Planning/Overlays/MapServer/3",
+          "label": "Falls Watershed Protection Overlay (-FWPOD)",
+          "geomType": "polygon",
+          "streamType": "perennial",
+          "bufFt": 100
+        },
+        {
+          "url": "https://maps.raleighnc.gov/arcgis/rest/services/Planning/Overlays/MapServer/2",
+          "label": "Urban Watershed Protection Overlay (-UWPOD)",
+          "geomType": "polygon",
+          "streamType": "perennial",
+          "bufFt": 100
+        },
+        {
+          "url": "https://maps.raleighnc.gov/arcgis/rest/services/Planning/Overlays/MapServer/4",
+          "label": "Swift Creek Watershed Protection Overlay (-SWPOD)",
+          "geomType": "polygon",
+          "streamType": "perennial",
+          "bufFt": 100
+        }
+      ]
+    },
+    "durham": {
+      "name": "City/County of Durham, NC",
+      "sources": [
+        {
+          "url": "https://services2.arcgis.com/G5vR3cOjh6g2Ed8E/arcgis/rest/services/Land_Development/FeatureServer/3",
+          "label": "Watershed Protection Overlay",
+          "geomType": "polygon",
+          "streamType": "perennial",
+          "bufFt": 100
+        }
+      ]
+    },
+    "charlotte": {
+      "name": "City of Charlotte, NC",
+      "sources": [
+        {
+          "url": "https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/Overlay_Watershed_/FeatureServer/0",
+          "label": "Watershed Overlay",
+          "geomType": "polygon",
+          "streamType": "perennial",
+          "bufFt": 100
+        }
+      ]
+    },
+    "apex": {
+      "name": "Town of Apex, NC",
+      "sources": [
+        {
+          "url": "https://gis.apexnc.org/server/rest/services/WR/Watershed_Protection_Overlay_Map/MapServer/15",
+          "label": "Perennial Stream Buffer (100 Feet)",
+          "geomType": "polygon",
+          "streamType": "perennial",
+          "bufFt": 100
+        },
+        {
+          "url": "https://gis.apexnc.org/server/rest/services/WR/Watershed_Protection_Overlay_Map/MapServer/14",
+          "label": "Intermittent Stream Buffer (50 Feet)",
+          "geomType": "polygon",
+          "streamType": "intermittent",
+          "bufFt": 50
+        }
+      ]
+    },
+    "morrisville": {
+      "name": "Town of Morrisville, NC",
+      "_note": "URL needed — check https://data-morrisvillenc.opendata.arcgis.com for watershed/riparian buffer layers",
+      "sources": []
+    },
+    "cary": {
+      "name": "Town of Cary, NC",
+      "_note": "URL needed — check https://data.townofcary.org or https://gis.townofcary.org for watershed overlay layers",
+      "sources": []
+    }
+  }
+}
